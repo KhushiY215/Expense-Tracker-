@@ -1,0 +1,55 @@
+# ── Node dependencies ───────────────────────────
+node_modules/
+jspm_packages/
+
+# ── Environment / Secrets ───────────────────────
+.env
+.env.*
+# If you ever keep a local copy of credentials or private keys
+*.key
+*.pem
+
+# ── Logs ────────────────────────────────────────
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+*.seed
+*.pid.lock
+
+# ── Build / Output ──────────────────────────────
+dist/
+build/
+coverage/
+.tmp/
+.cache/
+.nyc_output/
+
+# ── Database files (local backups/dumps) ────────
+*.sql
+*.dump
+*.bak
+
+# ── Runtime uploads or generated assets ─────────
+public/uploads/
+storage/
+tmp/
+
+# ── OS / Editor cruft ───────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# ── Optional: PM2 or process manager files ──────
+pids
+*.pid.lock
+
+# ── Tests / Coverage (if generated) ─────────────
+coverage/
